@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Você decide o futuro da IA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <!-- TELA 1 -->
+        <section class="tela ativa" id="tela1">
+            <h1>Você decide o futuro da IA</h1>
+            <p>Com a descoberta desta tecnologia uma professora de tecnologia decidiu fazer uma sequência de aulas sobre IA. No fim de uma aula, ela pede que Clara escreva um trabalho sobre o uso de tecnologia em sala de aula. Qual atitude Clara toma?</p>
+            <button onclick="mudarTela(2)">Utiliza IA para buscar informações</button>
+            <button onclick="mudarTela(2)">Baseia-se em pesquisas próprias</button>
+        </section>
+
+        <!-- TELA 2 -->
+        <section class="tela" id="tela2">
+            <h1>Você decide o futuro da IA</h1>
+            <p>Depois que Clara escreveu o trabalho, teve uma discussão sobre o impacto da IA no futuro do trabalho. O que Gabriel faz?</p>
+            <button onclick="mudarTela(3)">Defende novas oportunidades</button>
+            <button onclick="mudarTela(3)">Se preocupa com perda de empregos</button>
+        </section>
+
+        <!-- TELA 3 -->
+        <section class="tela" id="tela3">
+            <h1>Você decide o futuro da IA</h1>
+            <p>Ao final da discussão,Clara precisou criar uma imagem no computador que representasse o que pensa sobre IA. E agora?</p>
+            <button onclick="mudarTela(4)">Usa gerador de imagens com IA</button>
+            <button onclick="mudarTela(4)">Usa ferramenta tradicional</button>
+        </section>
+
+        <!-- TELA 4 -->
+        <section class="tela" id="tela4">
+            <h1>Você decide o futuro da IA</h1>
+            <p>Em 2049, Clara achou assustador pensar que máquinas agora poderiam mudar o mundo. Percebeu que a IA consegue explicar termos complicados de forma simplificada e isso ajudou muito suas pesquisas. Decidiu compartilhar seus conhecimentos usando ferramentas de pintura digital para iniciantes.</p>
+            <button onclick="mudarTela(1)">Recomeçar</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
